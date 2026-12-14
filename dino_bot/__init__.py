@@ -1,0 +1,1 @@
+"""Dino Bot: plays the Chrome Dinosaur Game by reading screen pixels."""
